@@ -338,6 +338,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built with ❤️ for emergency response and disaster management**
+**Built with ❤️🌟 for emergency response and disaster management**
 
 *Pravha Mobile - Empowering communities through technology*
